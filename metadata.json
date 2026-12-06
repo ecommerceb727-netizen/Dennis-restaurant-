@@ -1,0 +1,6 @@
+{
+  "name": "Dennis Restaurant",
+  "description": "Dennis Restaurant — Kenyan hospitality meets modern American dining. Good Food... Good Mood! Eat Well, Live Happy. Affordable meals starting from KSh 100/-. Call or WhatsApp 0180476451.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
